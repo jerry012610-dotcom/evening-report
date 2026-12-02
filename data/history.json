@@ -393,7 +393,9 @@
     "date": "20261202",
     "close": 41252.01,
     "change": -288.03,
-    "turnover": 1019875488256.0,
+    "turnover": 1022452984539.0,
+    "trust": 49.01,
+    "foreign": null,
     "txf_net": -108075
   }
 ]
