@@ -1,25 +1,5 @@
 [
   {
-    "date": "20261001",
-    "close": 48353.49,
-    "change": 413.36,
-    "turnover": 874046252416.0,
-    "margin": 6298.67,
-    "trust": 58.65,
-    "foreign": null,
-    "txf_net": -79554
-  },
-  {
-    "date": "20261002",
-    "close": 48475.74,
-    "change": 122.25,
-    "turnover": 938222196327.0,
-    "margin": 6351.04,
-    "trust": 57.69,
-    "foreign": null,
-    "txf_net": -80304
-  },
-  {
     "date": "20261005",
     "close": 49712.04,
     "change": 1236.3,
@@ -398,5 +378,22 @@
     "trust": 124.37,
     "foreign": null,
     "txf_net": -109983
+  },
+  {
+    "date": "20261201",
+    "close": 41540.04,
+    "change": 420.49,
+    "turnover": 1042833122430.0,
+    "margin": 4340.52,
+    "trust": 245.84,
+    "foreign": null,
+    "txf_net": -110584
+  },
+  {
+    "date": "20261202",
+    "close": 41252.01,
+    "change": -288.03,
+    "turnover": 1019875488256.0,
+    "txf_net": -108075
   }
 ]
