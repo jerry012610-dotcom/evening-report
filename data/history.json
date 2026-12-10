@@ -1,15 +1,5 @@
 [
   {
-    "date": "20261012",
-    "close": 49301.96,
-    "change": -11.48,
-    "turnover": 894521928358.0,
-    "margin": 6533.3,
-    "trust": 71.41,
-    "foreign": null,
-    "txf_net": -82806
-  },
-  {
     "date": "20261013",
     "close": 48341.31,
     "change": -960.65,
@@ -326,7 +316,8 @@
     "turnover": 694660790531.0,
     "margin": 4301.72,
     "trust": 85.21,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -107503
   },
   {
     "date": "20261130",
@@ -335,7 +326,8 @@
     "turnover": 1044432522234.0,
     "margin": 4310.65,
     "trust": 124.37,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -109983
   },
   {
     "date": "20261201",
@@ -344,7 +336,8 @@
     "turnover": 1042833122430.0,
     "margin": 4340.52,
     "trust": 245.84,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -110584
   },
   {
     "date": "20261202",
@@ -353,7 +346,8 @@
     "turnover": 1022452984539.0,
     "margin": 4341.8,
     "trust": 49.14,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -108075
   },
   {
     "date": "20261203",
@@ -362,7 +356,8 @@
     "turnover": 783412230305.0,
     "margin": 4378.92,
     "trust": 92.32,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -106688
   },
   {
     "date": "20261204",
@@ -371,7 +366,8 @@
     "turnover": 883371748830.0,
     "margin": 4369.81,
     "trust": 74.05,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -103586
   },
   {
     "date": "20261207",
@@ -380,7 +376,8 @@
     "turnover": 691408209105.0,
     "margin": 4276.41,
     "trust": -67.25,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -96978
   },
   {
     "date": "20261208",
@@ -389,6 +386,17 @@
     "turnover": 629935291773.0,
     "margin": 4290.95,
     "trust": -50.83,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -97085
+  },
+  {
+    "date": "20261209",
+    "close": 38633.29,
+    "change": -343.52,
+    "turnover": 566731023392.0,
+    "margin": 4292.0,
+    "trust": 21.49,
+    "foreign": null,
+    "txf_net": -97463
   }
 ]
