@@ -356,8 +356,7 @@
     "turnover": 783412230305.0,
     "margin": 4378.92,
     "trust": 92.32,
-    "foreign": null,
-    "txf_net": -106688
+    "foreign": null
   },
   {
     "date": "20261204",
@@ -366,8 +365,7 @@
     "turnover": 883371748830.0,
     "margin": 4369.81,
     "trust": 74.05,
-    "foreign": null,
-    "txf_net": -103586
+    "foreign": null
   },
   {
     "date": "20261207",
@@ -376,8 +374,7 @@
     "turnover": 691408209105.0,
     "margin": 4276.41,
     "trust": -67.25,
-    "foreign": null,
-    "txf_net": -96978
+    "foreign": null
   },
   {
     "date": "20261208",
@@ -386,8 +383,7 @@
     "turnover": 629935291773.0,
     "margin": 4290.95,
     "trust": -50.83,
-    "foreign": null,
-    "txf_net": -97085
+    "foreign": null
   },
   {
     "date": "20261209",
@@ -396,7 +392,6 @@
     "turnover": 566731023392.0,
     "margin": 4292.0,
     "trust": 21.49,
-    "foreign": null,
-    "txf_net": -97463
+    "foreign": null
   }
 ]
