@@ -1,15 +1,5 @@
 [
   {
-    "date": "20261014",
-    "close": 48625.83,
-    "change": 284.52,
-    "turnover": 978137416296.0,
-    "margin": 6515.67,
-    "trust": 160.27,
-    "foreign": null,
-    "txf_net": -86814
-  },
-  {
     "date": "20261015",
     "close": 46969.87,
     "change": -1655.96,
@@ -398,5 +388,15 @@
     "trust": 18.43,
     "foreign": null,
     "txf_net": -100001
+  },
+  {
+    "date": "20261211",
+    "close": 36814.39,
+    "change": -2065.73,
+    "turnover": 619678527784.0,
+    "margin": 4238.24,
+    "trust": -97.16,
+    "foreign": null,
+    "txf_net": -96653
   }
 ]
