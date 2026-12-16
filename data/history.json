@@ -393,8 +393,9 @@
     "date": "20261215",
     "close": 36102.06,
     "change": -926.11,
-    "turnover": 622553203688.0,
-    "trust": -213.99,
+    "turnover": 628025862366.0,
+    "margin": 4180.46,
+    "trust": -198.7,
     "foreign": null,
     "txf_net": -93429
   }
