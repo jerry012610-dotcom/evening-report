@@ -326,8 +326,7 @@
     "turnover": 619678527784.0,
     "margin": 4238.24,
     "trust": -97.16,
-    "foreign": null,
-    "txf_net": -96653
+    "foreign": null
   },
   {
     "date": "20261214",
@@ -345,7 +344,8 @@
     "turnover": 628025862366.0,
     "margin": 4180.46,
     "trust": -198.7,
-    "foreign": null
+    "foreign": null,
+    "txf_net": -93429
   },
   {
     "date": "20261216",
